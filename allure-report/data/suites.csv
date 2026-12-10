@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9251","Browser Playwright test","","2026-12-07","passed","2026-12-07","","UIBasics.spec.js","",""
+"","3602","UI Controls","","2026-12-07","passed","2026-12-07","","UIBasics.spec.js","",""
+"","4557","child window handling","","2026-12-07","passed","2026-12-07","","UIBasics.spec.js","",""

@@ -1,0 +1,44 @@
+import { expect, type Locator, type Page } from '@playwright/test';
+import { test } from '@playwright/test';
+
+let message1 : string = "Hello";
+message1 = "bye";
+console.log(message1);
+
+let age1: number = 20;
+console.log(age1);
+
+let isActive1: boolean = false;
+let numbers1:number[] = [1,2,3];
+let data: any = "this could be any data type";
+data=42;
+console.log(data);
+function addNum(a:number,b:number): number
+{
+    return a+b;
+}
+console.log(addNum(3,4));
+
+let user :{name: string, age: number,location: string} = {name: "Bob", age: 30, location: "Atlanta"};
+console.log(user.name,user.age);
+console.log(user.location);  
+
+
+//const {test, expect} = require('@playwright/test');
+class CartPage
+{
+
+page: Page;    
+constructor(page: Page)
+{
+    cartProducts:Locator;
+
+    this.page = page;
+    this.cartProducts = page.locator("div li").first();
+    this.productsText = page.locator(".card-body b");
+    this.cart =  page.locator("[routerlink*='cart']");
+    this.orders = page.locator("button[routerlink*='myorders']");
+    this.checkout = page.locator("text=Checkout");
+
+}
+
