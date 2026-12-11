@@ -60,4 +60,8 @@ test('@API Place the order', async ({page})=>
 });
 
 //Verify if order created is showing in history page
+<<<<<<< HEAD
 // Precondition - create order
+=======
+// Precondition - create order
+>>>>>>> 3d0db41 (fixing the issues in the project)

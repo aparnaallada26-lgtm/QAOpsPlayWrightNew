@@ -78,22 +78,4 @@
    //console.log(domain);
     await page.locator("#username").fill(domain);
     console.log(await page.locator("#username").inputValue());
-
-
-
-
-    
-    
-
-
-
-
-
  })
-
-
-
- 
-
-
-
