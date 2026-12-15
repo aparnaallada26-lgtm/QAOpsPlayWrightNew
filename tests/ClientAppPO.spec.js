@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 const { customtest1 } = require('../utils/test-base');
 
 const { POManager } = require('../pageObjects/POManager');
-//Json->string->js object
+//const dataset -Json->string->js object
 const dataset = JSON.parse(JSON.stringify(require("../utils/placeOrderTestData.json")));
 
 
